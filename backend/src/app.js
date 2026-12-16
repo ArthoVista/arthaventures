@@ -20,6 +20,7 @@ app.use(cors({
   origin: [
     FRONTEND_URL,
     "http://localhost:5173",
+    "https://www.arthaventures.co.in"
   ],
   methods: ["GET", "POST", "OPTIONS"],
   allowedHeaders: ["Content-Type"],
