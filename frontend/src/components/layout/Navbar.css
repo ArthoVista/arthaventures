@@ -1,3 +1,6 @@
+/* ═══════════════════════════════
+   NAVBAR
+═══════════════════════════════ */
 .site-header {
   background: rgba(255, 255, 255, 0.92);
   backdrop-filter: blur(14px);
@@ -21,8 +24,8 @@
 }
 
 .brand img {
-  width: 78px;
-  height: 78px;
+  width: 68px;
+  height: 68px;
   object-fit: contain;
   transition: opacity 0.2s ease;
 }
@@ -37,7 +40,7 @@
 
 .nav-links > a:not(.btn) {
   color: var(--navy);
-  font-size: 18px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.1px;
   position: relative;
