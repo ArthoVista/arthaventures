@@ -1,0 +1,517 @@
+.service-detail-hero {
+  background: var(--navy);
+  padding: 70px 0 80px;
+}
+
+.service-detail-hero .section-title {
+  color: var(--white);
+}
+
+.service-detail-hero .section-description {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.back-link {
+  display: inline-block;
+  margin-bottom: 24px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.back-link:hover {
+  color: var(--orange);
+}
+
+/* section-label is a span, make margin work */
+.service-detail-hero .section-label,
+.service-information .section-label,
+.enquiry-layout .section-label {
+  display: none;
+}
+
+.service-information {
+  background: var(--background);
+}
+
+.service-overview {
+  margin-bottom: 50px;
+}
+
+
+.service-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.service-info-block {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+}
+
+.service-info-block h3 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--navy);
+  margin-bottom: 18px;
+}
+
+.service-info-block ul,
+.service-info-block ol {
+  padding-left: 20px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.service-info-block li + li {
+  margin-top: 8px;
+}
+
+.service-info-block li::marker {
+  color: var(--orange);
+  font-weight: 700;
+}
+
+.service-faq {
+  margin-top: 70px;
+}
+
+.service-faq .section-title {
+  margin-bottom: 30px;
+}
+
+.service-faq details {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 14px;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.service-faq details[open] {
+  border-color: var(--orange);
+}
+
+.service-faq summary {
+  position: relative;
+  padding: 20px 56px 20px 24px;
+  font-weight: 700;
+  color: var(--navy);
+  cursor: pointer;
+  list-style: none;
+}
+
+.service-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.service-faq summary::after {
+  content: "+";
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  color: var(--orange);
+  transition: var(--transition);
+}
+
+.service-faq details[open] summary::after {
+  content: "−";
+}
+
+.service-faq details p {
+  padding: 0 24px 22px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.enquiry-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.enquiry-intro {
+  position: sticky;
+  top: 100px;
+}
+
+.dynamic-enquiry-form {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(35, 50, 79, 0.06);
+}
+
+.dynamic-enquiry-form h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--navy);
+  margin-bottom: 28px;
+}
+
+.dynamic-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.dynamic-form-group > label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.dynamic-form-group > label span {
+  color: var(--orange);
+}
+
+.dynamic-enquiry-form input,
+.dynamic-enquiry-form textarea,
+.dynamic-enquiry-form select {
+  font: inherit;
+}
+
+.dynamic-form-group input:not([type="checkbox"]):not([type="radio"]),
+.dynamic-form-group textarea,
+.dynamic-form-group select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--white);
+  color: var(--text);
+  outline: none;
+  transition: var(--transition);
+}
+
+.dynamic-form-group textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.dynamic-form-group input:focus,
+.dynamic-form-group textarea:focus,
+.dynamic-form-group select:focus {
+  border-color: var(--orange);
+  box-shadow: 0 0 0 3px rgba(201, 107, 47, 0.12);
+}
+
+.dynamic-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+}
+
+.dynamic-options label,
+.dynamic-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.dynamic-options input,
+.dynamic-checkbox input,
+.consent-checkbox input {
+  accent-color: var(--orange);
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+.form-subheading {
+  font-family: 'Manrope', sans-serif;
+  margin: 30px 0 20px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  color: var(--navy);
+}
+
+.form-note {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.dynamic-enquiry-form > form > .form-note {
+  margin-top: 20px;
+}
+
+.consent-checkbox {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin: 25px 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+  cursor: pointer;
+}
+
+.consent-checkbox input {
+  margin-top: 4px;
+}
+
+.form-error {
+  color: #c0392b;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.form-success {
+  color: #21834a;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.dynamic-enquiry-form .btn {
+  width: 100%;
+}
+
+.dynamic-enquiry-form .btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.resend-otp {
+  display: block;
+  margin: 20px auto 0;
+  border: 0;
+  background: transparent;
+  color: var(--orange);
+  font-weight: 700;
+}
+
+.resend-otp:hover {
+  text-decoration: underline;
+}
+
+/*SUCCESS  */
+.enquiry-success {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.enquiry-success p {
+  color: green;
+}
+
+.tracking-id {
+  font-size: 20px;
+  color: var(--orange);
+  overflow-wrap: anywhere;
+}
+
+.enquiry-success .btn {
+  width: auto;
+}
+
+@media (max-width: 900px) {
+  .enquiry-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .enquiry-intro {
+    position: static;
+  }
+}
+.enquiry-success-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.enquiry-success-actions .btn {
+  width: auto;
+}
+
+@media (max-width: 768px) {
+  .service-detail-hero {
+    padding: 50px 0 60px;
+  }
+
+  .service-info-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 18px;
+  }
+
+  .service-info-block {
+    padding: 24px;
+  }
+
+  .service-faq {
+    margin-top: 50px;
+  }
+
+  .dynamic-enquiry-form {
+    padding: 26px 20px;
+  }
+
+  .dynamic-enquiry-form h2 {
+    font-size: 22px;
+  }
+}
+
+
+/* HERO */
+.service-detail-hero {
+  text-align: left;
+}
+
+.service-detail-hero .container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.service-detail-hero .section-title {
+  text-align: left;
+  width: 100%;
+  margin: 0 0 18px;
+}
+
+.service-detail-hero .section-description {
+  text-align: left;
+  width: 100%;
+  max-width: 850px;
+  margin: 0 0 28px;
+  font-size: 17.5px;
+  line-height: 1.8;
+}
+
+/* HOW WE CAN ASSIST YOU */
+.service-overview {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 0 45px;
+}
+
+.service-overview .section-title {
+  text-align: left;
+  margin: 0 0 18px;
+}
+
+.service-overview .section-description {
+  width: 100%;
+  max-width: 850px;
+  margin: 0;
+  text-align: left;
+  font-size: 17.5px;
+  line-height: 1.85;
+}
+
+/* INFORMATION CARDS */
+.service-info-block {
+  height: 100%;
+}
+
+.service-info-block ul,
+.service-info-block ol {
+  font-size: 16.5px;
+  line-height: 1.85;
+}
+
+.service-info-block li {
+  padding-left: 3px;
+}
+
+/* FAQ */
+.service-faq details p {
+  font-size: 16.5px;
+  line-height: 1.85;
+}
+
+/* QUERY SECTION */
+.enquiry-layout {
+  grid-template-columns: 1fr 1.3fr;
+  gap: 60px;
+  align-items: start;
+}
+
+.enquiry-intro {
+  position: sticky;
+  top: 110px;
+  text-align: left;
+}
+
+.enquiry-intro .section-title {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.enquiry-intro .section-description {
+  max-width: 480px;
+  margin: 0;
+  text-align: left;
+  font-size: 17.5px;
+  line-height: 1.85;
+}
+
+/* FORM SPACING */
+.dynamic-enquiry-form h2 {
+  margin: 0 0 14px;
+}
+
+.dynamic-enquiry-form > form > .form-note {
+  margin: 0 0 24px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.dynamic-form-group {
+  margin-bottom: 22px;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .enquiry-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .enquiry-intro {
+    position: static;
+  }
+
+  .enquiry-intro .section-description {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .service-overview {
+    margin-bottom: 35px;
+  }
+
+  .service-info-block ul,
+  .service-info-block ol,
+  .service-faq details p {
+    font-size: 16px;
+  }
+
+  .service-detail-hero .section-description,
+  .service-overview .section-description,
+  .enquiry-intro .section-description {
+    font-size: 16.5px;
+  }
+}
