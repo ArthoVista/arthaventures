@@ -54,7 +54,7 @@ function Home() {
             </div>
             <h1>
               From where you are…
-              <span className="hero-accent">We take you up to ₹50 Cr.</span>
+              <span className="hero-accent">We take you up to ₹50CR.</span>
             </h1>
             <p>
               Business guidance for registrations, certifications, government

@@ -16,15 +16,29 @@ app.disable("x-powered-by");
 
 app.use(helmet());
 
-app.use(cors({
-  origin: [
-    FRONTEND_URL,
-    "http://localhost:5173",
-    "https://www.arthaventures.co.in"
-  ],
+const allowedOrigins = new Set([
+  FRONTEND_URL,
+  "http://localhost:5173",
+  "http://localhost:4173",
+  "https://arthaventures.co.in",
+  "https://www.arthaventures.co.in",
+]);
+
+const corsOptions = {
+  origin: (origin, callback) => {
+    // Allow requests with no origin (server-to-server, curl, mobile apps)
+    if (!origin) return callback(null, true);
+    if (allowedOrigins.has(origin)) return callback(null, true);
+    callback(new Error(`CORS: origin not allowed — ${origin}`));
+  },
   methods: ["GET", "POST", "OPTIONS"],
   allowedHeaders: ["Content-Type"],
-}));
+  credentials: false,
+};
+
+// Handle preflight for all routes, then apply CORS to all responses
+app.options("*", cors(corsOptions));
+app.use(cors(corsOptions));
 
 app.use(express.json({ limit: "10kb" }));
 
