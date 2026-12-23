@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { servicesData } from "./Services";
 import { getServiceContent } from "../../data/serviceContent";
+import { useReveal } from "../../hooks/useReveal";
 import "./ServiceDetails.css";
 import { submitQuery } from "../../utils/googleSheets";
 
@@ -13,6 +14,8 @@ function ServiceDetails() {
   const [customer, setCustomer] = useState({ name: "", phone: "", email: "", message: "", });
   const [consent, setConsent] = useState(false);
   const [error, setError] = useState("");
+
+  useReveal();
 
   function updateCustomer(e) {
     setCustomer({...customer, [e.target.name]: e.target.value,});
