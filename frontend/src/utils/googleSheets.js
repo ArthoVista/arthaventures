@@ -4,7 +4,7 @@ const API_URL = import.meta.env.VITE_API_URL;
 // backend is unreachable. Keep in sync with backend/.env value.
 const DIRECT_SHEETS_URL = import.meta.env.VITE_SHEETS_URL || "";
 
-/* ── helpers ─────────────────────────────────────────── */
+/* ── helpers  */
 
 async function postToBackend(query) {
   const response = await fetch(`${API_URL}/api/queries`, {
