@@ -1,3 +1,4 @@
+/* Everything is prefixed svc- so it can't clash with other pages */
 .svc-page {
   overflow-x: clip;
   --ink: var(--navy, #0f2340);
@@ -7,7 +8,7 @@
 
 .svc-page svg { width: 1em; height: 1em; flex: none; }
 
-/*  HERO  */
+/* ═══════════ HERO ═══════════ */
 .svc-hero {
   position: relative;
   overflow: hidden;
@@ -186,11 +187,9 @@
   position: relative;
   z-index: 1;
   overflow: hidden;
-  margin: -28px -20px 0;
   padding: 16px 0;
   background: linear-gradient(90deg, var(--brand), var(--brand-light));
   color: #fff;
-  transform: rotate(-1.3deg);
   box-shadow: 0 14px 30px rgba(15,35,64,.18);
 }
 .svc-marquee-track { display: flex; width: max-content; animation: svc-scroll 32s linear infinite; }
@@ -336,7 +335,7 @@
 @keyframes svc-pulse  { 0% { box-shadow: 0 0 0 0 rgba(240,136,62,.55); } 100% { box-shadow: 0 0 0 38px rgba(240,136,62,0); } }
 @keyframes svc-ripple { 0% { scale: .5; opacity: 1; } 100% { scale: 4; opacity: 0; } }
 
-/*  RESPONSIVE  */
+/* ═══════════ RESPONSIVE ═══════════ */
 @media (max-width: 960px) {
   .svc-hero-inner { grid-template-columns: 1fr; text-align: center; gap: 48px; }
   .svc-hero-copy p { margin-inline: auto; }
